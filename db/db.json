@@ -1,0 +1,159 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "kavin_dev",
+      "name": "Kavin R",
+      "bio": "Frontend Developer | React 🚀",
+      "profilePic": "https://i.pravatar.cc/150?img=1",
+      "followers": 1200,
+      "following": 300
+    },
+    {
+      "id": "2",
+      "username": "john_doe",
+      "name": "John Doe",
+      "bio": "Traveler 🌍",
+      "profilePic": "https://i.pravatar.cc/150?img=2",
+      "followers": 890,
+      "following": 150
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "username": "kavin_dev",
+      "profilePic": "https://i.pravatar.cc/150?img=1",
+      "image": "https://picsum.photos/500/500?random=1",
+      "caption": "Building my Instagram clone 😎",
+      "likes": 120,
+      "createdAt": "2026-07-25T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "username": "john_doe",
+      "profilePic": "https://i.pravatar.cc/150?img=2",
+      "image": "https://picsum.photos/500/500?random=2",
+      "caption": "Travel vibes ✈️",
+      "likes": 300,
+      "createdAt": "2026-07-24T15:30:00Z"
+    },
+    {
+      "id": "3",
+      "username": "alex_tech",
+      "profilePic": "https://i.pravatar.cc/150?img=3",
+      "image": "https://picsum.photos/500/500?random=3",
+      "caption": "React is awesome 🔥",
+      "likes": 210,
+      "createdAt": "2026-07-23T12:20:00Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "postId": 1,
+      "userId": 2,
+      "text": "Nice work bro 🔥"
+    },
+    {
+      "id": "2",
+      "postId": 2,
+      "userId": 1,
+      "text": "Awesome place!"
+    }
+  ],
+  "stories": [
+    {
+      "id": "1",
+      "username": "kavin_dev",
+      "profilePic": "https://i.pravatar.cc/150?img=1",
+      "image": "/src/assets/story1.jpg"
+    },
+    {
+      "id": "2",
+      "username": "john_doe",
+      "profilePic": "https://i.pravatar.cc/150?img=2",
+      "image": "/src/assets/story2.jpg"
+    },
+    {
+      "id": "3",
+      "username": "alex_tech",
+      "profilePic": "https://i.pravatar.cc/150?img=3",
+      "image": "/src/assets/story3.jpg"
+    }
+  ],
+  "likes": [
+    {
+      "id": "1",
+      "postId": 1,
+      "userId": 2
+    },
+    {
+      "id": "2",
+      "postId": 2,
+      "userId": 1
+    }
+  ],
+  "messages": [
+    {
+      "id": "1",
+      "fromUserId": 1,
+      "toUserId": 2,
+      "text": "Hey bro!",
+      "createdAt": "2026-07-27T12:00:00Z"
+    },
+    {
+      "id": "2",
+      "fromUserId": 2,
+      "toUserId": 1,
+      "text": "Hello! 👋",
+      "createdAt": "2026-07-27T12:01:00Z"
+    }
+  ],
+  "profile": [
+    {
+      "id": "2",
+      "username": "dani_d",
+      "profilePic": "https://i.pravatar.cc/150?img=24"
+    }
+  ],
+  "suggestions": [
+    {
+      "id": "1",
+      "username": "kavin_dev",
+      "profilePic": "https://i.pravatar.cc/150?img=1"
+    },
+    {
+      "id": "2",
+      "username": "john_doe",
+      "profilePic": "https://i.pravatar.cc/150?img=2"
+    },
+    {
+      "id": "3",
+      "username": "_alex",
+      "profilePic": "https://i.pravatar.cc/150?img=3"
+    },
+    {
+      "id": "4",
+      "username": "tech",
+      "profilePic": "https://i.pravatar.cc/150?img=3"
+    },
+    {
+      "id": "5",
+      "username": "alex_tech",
+      "profilePic": "https://i.pravatar.cc/150?img=3"
+    }
+  ],
+  "followers": [
+    {
+      "id": "3",
+      "username": "alex_tech",
+      "profilePic": "https://i.pravatar.cc/150?img=3"
+    },
+    {
+      "id": "c4U-RRDNZ24",
+      "username": "kavin_dev"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
